@@ -20,6 +20,9 @@ Key facts:
 05 · Now: adding AI to make the system adapt. Heat pumps, home energy management and flexible demand all need software that decides well. After the Ironhack AI Consulting and Integration programme (400+ hours), he builds agents and copilots for these problems.
 Why he does this: "I am dedicated to steering my work towards carbon neutrality and efficiency: products that help buildings use less energy, and energy systems run on less waste, every year from here on."
 
+## [availability] Availability and what I'm looking for | overview
+Anand is open to a full-time Senior Product Manager or Product Lead role in IoT, smart buildings, energy, heating and applied AI. He is open to relocate anywhere in Germany, works hybrid, and is available at short notice.
+
 ## [smartivate] Configurator · Summary | smartivate
 SmartHome Configurator (Smartivate). Stage: 0 → 1. Co-founder and Product Lead, 2018 to present. He built Germany's first IoT SaaS configurator, designed to remove smart home fragmentation and speed up energy efficiency.
 In short: Co-founder and Product Lead of Germany's first cross-brand IoT SaaS configurator: 450+ plug-and-play devices mapped for compatibility, 2,500+ users, EXIST-funded.
@@ -163,7 +166,7 @@ Portfolio Copilot (interview showcase for product portfolio management, 2026). A
 Tools: Streamlit, LLM intake, stage gates, business case model.
 
 ## [contact] Contact | contact
-"Ready to bring smart energy products to the next level." Anand is open to senior product roles in IoT, smart buildings, energy and applied AI. Visitors can book a virtual coffee to get to know him, message him on LinkedIn (linkedin.com/in/anandnarasipuram) or email anand.narasipuram@gmail.com. His CV (2 pages, PDF) can be downloaded in English and German.
+"Ready to bring smart energy products to the next level." Anand is open to senior product roles in IoT, smart buildings, energy and applied AI. Visitors can book an intro call to get to know him, message him on LinkedIn (linkedin.com/in/anandnarasipuram) or email anand.narasipuram@gmail.com. His CV (2 pages, PDF) can be downloaded in English and German.
 Role: Senior Product Manager, IoT, Smart Energy & Applied AI. Based in Frankfurt, Germany.
 
 ## [facts] Facts | contact

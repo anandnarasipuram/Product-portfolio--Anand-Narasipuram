@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Portfolio von Anand Narasipuram, Senior Product Manager für IoT, Smart Energy und angewandte KI: SmartHome-Konfigurator (Smartivate), EcoMate (Uponor), Intelligent Heating Control (E.ON One), Zertifikate, Auszeichnungen und KI-Projekte.">
-<meta property="og:title" content="Anand Narasipuram">
-<meta property="og:description" content="Portfolio von Anand Narasipuram, Senior Product Manager für IoT, Smart Energy und angewandte KI: SmartHome-Konfigurator (Smartivate), EcoMate (Uponor), Intelligent Heating Control (E.ON One), Zertifikate, Auszeichnungen und KI-Projekte.">
+<meta name="description" content="Offen für eine Vollzeitrolle, kurzfristig verfügbar. Portfolio von Anand Narasipuram, Senior Product Manager für IoT, Smart Energy und angewandte KI: SmartHome-Konfigurator (Smartivate), EcoMate (Uponor), Intelligent Heating Control (E.ON One), Zertifikate, Auszeichnungen und KI-Projekte.">
+<meta property="og:title" content="Anand Narasipuram, Senior Product Manager (IoT &amp; Energie), offen für neue Rollen">
+<meta property="og:description" content="Offen für eine Vollzeitrolle, kurzfristig verfügbar. Portfolio von Anand Narasipuram, Senior Product Manager für IoT, Smart Energy und angewandte KI: SmartHome-Konfigurator (Smartivate), EcoMate (Uponor), Intelligent Heating Control (E.ON One), Zertifikate, Auszeichnungen und KI-Projekte.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:image" content="https://anandnarasipuram.com/og-image.jpg">
@@ -16,7 +16,7 @@
 <meta name="twitter:image" content="https://anandnarasipuram.com/og-image.jpg">
 <link rel="alternate" hreflang="en" href="https://anandnarasipuram.com/">
 <link rel="alternate" hreflang="de" href="https://anandnarasipuram.com/de/">
-<title>Anand Narasipuram</title>
+<title>Anand Narasipuram, Senior Product Manager (IoT &amp; Energie), offen für neue Rollen</title>
 <link rel="preload" href="../fonts/dm-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face { font-family: "DM Sans"; src: url("../fonts/dm-sans-var.woff2") format("woff2"); font-weight: 100 1000; font-style: normal; font-display: swap; }
@@ -540,6 +540,31 @@ body { padding-bottom: 84px; }
 .tabs a.src { box-shadow: inset 0 -3px 0 var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .tabs a.src::before { align-self: end; }
 .tabs a .srcn { position: absolute; top: 2px; right: 2px; z-index: 1; padding: 2px 3px; font-family: var(--note); font-style: normal; font-size: .5625rem; line-height: 1; letter-spacing: .02em; background: var(--accent); color: var(--bg); }
+/* availability: status pill, hero buttons, "what I'm looking for" strip */
+.hero .c-5 { container-type: inline-size; }
+.status { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding: 6px 12px; border: 1.5px solid var(--fg); border-radius: 999px; font-family: var(--note); font-size: .82rem; line-height: 1.3; white-space: nowrap; max-width: 100%; overflow: hidden; }
+.status b { font-weight: 500; }
+.status .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #1fa971; animation: dot-pulse 1.1s ease-out 2; }
+@keyframes dot-pulse { 0% { box-shadow: 0 0 0 0 rgba(31,169,113,.6); } 100% { box-shadow: 0 0 0 9px rgba(31,169,113,0); } }
+@media (prefers-reduced-motion: reduce) { .status .dot { animation: none; } }
+/* one line always: drop the last phrase, then the middle one, when the column is too narrow */
+@container (max-width: 439px) { :lang(en) .status .s3 { display: none; } }
+@container (max-width: 355px) { :lang(en) .status .s3 { display: inline; } :lang(en) .status .s2 { display: none; } }
+@container (max-width: 524px) { :lang(de) .status .s3 { display: none; } }
+@container (max-width: 414px) { :lang(de) .status .s3 { display: inline; } :lang(de) .status .s2 { display: none; } }
+.hero .who { margin-top: 18px; }
+.cta.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cta.primary:hover { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+:root[data-theme="dark"] .cta.primary { color: #120c24; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cta.primary { color: #120c24; } }
+:root[data-theme="dark"] .cta.primary:hover, :root[data-theme="light"] .cta.primary:hover { color: var(--bg); }
+.ctas .quiet { align-self: center; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.seek { margin-top: clamp(36px, 5vw, 56px); padding-top: 18px; border-top: 1.5px solid var(--fg); }
+.seek-h { margin: 0; font-family: var(--note); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.seek dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 28px; margin: 16px 0 0; }
+.seek dt { font-family: var(--note); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.seek dd { margin: 6px 0 0; font-weight: 600; }
+@media (max-width: 799px) { .seek dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -573,15 +598,17 @@ body { padding-bottom: 84px; }
 <div class="cols" style="margin-top:0">
 <div class="c-5">
 <h1 id="h-hero">Die Zukunft smarter Gebäude optimieren</h1>
-<p class="who"><strong>Ausgewählte Produktarbeit</strong><br/><span class="role">Senior Product Manager, IoT, Smart Energy &amp; Applied AI</span></p>
+<p class="status"><span class="dot" aria-hidden="true"></span><span><b>Offen für neue Aufgaben</b><span class="s2"> · kurzfristig verfügbar</span><span class="s3"> · Deutschland</span></span></p>
+<p class="who"><strong>Auf der Suche nach meiner nächsten Produktrolle</strong><br/><span class="role">Senior Product Manager, IoT, Smart Energy &amp; Applied AI</span></p>
 <p class="pitch">Ich entwickle vernetzte Heizungs- und Energieprodukte, vom geförderten Start-up bis zur Plattform, die in Hunderten von Gebäuden läuft.</p>
-<span class="ctas"><a class="cta" href="#ai-projects">Meine KI-Projekte ansehen</a><a class="cta" href="#contact">Kontakt aufnehmen</a><a class="cta" href="../cv/CV_Anand_Narasipuram_DE.pdf" download>CV herunterladen</a></span><br/><a class="cue" href="#journey" id="cue"><i></i>Scrollen zum Herauszoomen</a>
+<span class="ctas"><a class="cta primary" href="#contact">Über eine Rolle sprechen</a><a class="cta" href="../cv/CV_Anand_Narasipuram_DE.pdf" download>CV herunterladen</a><a class="quiet" href="#ai-projects">Meine KI-Projekte ansehen</a></span><br/><a class="cue" href="#journey" id="cue"><i></i>Scrollen zum Herauszoomen</a>
 </div>
 <figure class="fig-box c-7">
 <div aria-label="Isometrisches App-Fenster, in vier Ebenen aufgeteilt. Mit dem Zeiger darüberfahren, um die Lücken zu öffnen." class="fig" id="fig-hero" role="img"></div>
 <figcaption aria-hidden="true" id="cap-hero"><span>Mit der Maus über die Zeichnung fahren, um die Ebenen zu öffnen.</span> <span class="read"></span></figcaption>
 </figure>
 </div>
+<div class="seek"><p class="seek-h" id="h-seek">Wonach ich suche</p><dl aria-labelledby="h-seek"><div><dt>Rolle</dt><dd>Senior Product Manager, Product Lead</dd></div><div><dt>Branche</dt><dd>IoT, Smart Buildings, Energie, Heizung, angewandte KI</dd></div><div><dt>Standort</dt><dd>Umzug innerhalb Deutschlands möglich, hybrid</dd></div><div><dt>Start</dt><dd>Kurzfristig, Vollzeit</dd></div></dl></div>
 <dl class="facts">
 <div><dt>7+ Jahre</dt><dd>Produktmanagement von A bis Z in IoT, Smart Home und Home-Energiemanagement (HEMS), jetzt mit angewandter KI.</dd></div>
 <div><dt class="rust">Bis zu 18 %</dt><dd>Heizenergie eingespart durch eine SaaS-Lösung für intelligente Heizungsregelung.</dd></div>
@@ -1029,8 +1056,8 @@ body { padding-bottom: 84px; }
 <div class="cols top" style="margin-top:0">
 <div class="c-7">
 <h2 id="h-contact">Bereit, smarte Energieprodukte auf das nächste Level zu bringen.</h2>
-<p class="lede">Offen für Senior-Product-Rollen in IoT, Smart Buildings, Energie und angewandter KI. Buchen Sie einen virtuellen Kaffee, um mich kennenzulernen, oder schreiben Sie mir auf LinkedIn.</p>
-<span class="ctas"><a class="cta" href="https://calendar.app.google/npUWc7JedvNhQCZS7" rel="noopener" target="_blank">Virtuellen Kaffee buchen</a><a class="cta" href="https://www.linkedin.com/in/anandnarasipuram" rel="noopener">Schreiben Sie mir auf LinkedIn</a></span>
+<p class="lede">Offen für Senior-Product-Rollen in IoT, Smart Buildings, Energie und angewandter KI. Buchen Sie ein Kennenlerngespräch oder schreiben Sie mir auf LinkedIn.</p>
+<span class="ctas"><a class="cta" href="https://calendar.app.google/npUWc7JedvNhQCZS7" rel="noopener" target="_blank">Kennenlerngespräch buchen</a><a class="cta" href="https://www.linkedin.com/in/anandnarasipuram" rel="noopener">Schreiben Sie mir auf LinkedIn</a></span>
 <p class="cvdl">Meinen Lebenslauf herunterladen (2 Seiten, PDF): <a download="" href="../cv/CV_Anand_Narasipuram_DE.pdf">Deutsch</a> · <a download="" href="../cv/CV_Anand_Narasipuram_EN.pdf">English</a></p>
 </div>
 <figure class="fig-box sm c-5">
@@ -1047,14 +1074,14 @@ body { padding-bottom: 84px; }
 <div><dt>Name</dt><dd>Anand Narasipuram</dd></div>
 <div><dt>Rolle</dt><dd>Senior Product Manager, IoT, Smart Energy &amp; Applied AI</dd></div>
 <div><dt>Wohnort</dt><dd>Frankfurt, Deutschland</dd></div>
-<div><dt>Virtueller Kaffee</dt><dd><a href="https://calendar.app.google/npUWc7JedvNhQCZS7" rel="noopener" target="_blank">Termin mit mir buchen</a></dd></div>
+<div><dt>Kennenlerngespräch</dt><dd><a href="https://calendar.app.google/npUWc7JedvNhQCZS7" rel="noopener" target="_blank">Kennenlerngespräch buchen</a></dd></div>
 <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/anandnarasipuram" rel="noopener">linkedin.com/in/anandnarasipuram</a></dd></div>
 </dl>
 </div>
 </div>
 </section>
 </main>
-<a class="fab coffee" href="https://calendar.app.google/npUWc7JedvNhQCZS7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M12 3v3"/></svg><span>Kaffee buchen</span></a>
+<a class="fab coffee" href="https://calendar.app.google/npUWc7JedvNhQCZS7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M12 3v3"/></svg><span>Sprechen wir</span></a>
 <button class="fab askai" id="askai" type="button" aria-expanded="false" aria-controls="ai"><span class="badge" aria-hidden="true">AI</span><span>Frag meine KI</span><kbd aria-hidden="true">/</kbd></button>
 <div class="ai" id="ai" role="dialog" aria-label="Frag meine KI" hidden>
   <div class="ai-card">
@@ -1065,7 +1092,7 @@ body { padding-bottom: 84px; }
   </div>
   <form class="ai-form" id="aiform"><input id="aiq" type="text" maxlength="300" autocomplete="off" placeholder="Frag etwas über meine Arbeit…" aria-label="Deine Frage"><button type="submit">Fragen</button></form>
 </div>
-<script type="application/json" id="ai-i18n">{"lang": "de", "chips": ["Was hast du bei E.ON One gebaut?", "Welche Märkte hast du bei Uponor betreut?", "Was kannst du nicht beantworten?"], "reading": "Lese alle {n} Abschnitte…", "readingNoN": "Lese die Website…", "used": "Verwendet:", "source": "Quelle", "again": "Weitere Frage stellen…", "emailMe": "Schreib mir", "coffee": "Kaffee buchen", "coffeeUrl": "https://calendar.app.google/npUWc7JedvNhQCZS7", "mailto": "mailto:anand.narasipuram@gmail.com", "err": {"timeout": "Das hat zu lange gedauert. Bitte versuch es noch einmal.", "network": "Der Assistent ist gerade nicht erreichbar. Bitte prüf deine Verbindung und versuch es noch einmal.", "rate": "Das waren viele Fragen in kurzer Zeit. Bitte warte eine Minute und versuch es dann noch einmal.", "server": "Auf meiner Seite ist etwas schiefgelaufen. Bitte versuch es später noch einmal."}}</script>
+<script type="application/json" id="ai-i18n">{"lang": "de", "chips": ["Was hast du bei E.ON One gebaut?", "Welche Märkte hast du bei Uponor betreut?", "Was kannst du nicht beantworten?"], "reading": "Lese alle {n} Abschnitte…", "readingNoN": "Lese die Website…", "used": "Verwendet:", "source": "Quelle", "again": "Weitere Frage stellen…", "emailMe": "Schreib mir", "coffee": "Sprechen wir", "coffeeUrl": "https://calendar.app.google/npUWc7JedvNhQCZS7", "mailto": "mailto:anand.narasipuram@gmail.com", "err": {"timeout": "Das hat zu lange gedauert. Bitte versuch es noch einmal.", "network": "Der Assistent ist gerade nicht erreichbar. Bitte prüf deine Verbindung und versuch es noch einmal.", "rate": "Das waren viele Fragen in kurzer Zeit. Bitte warte eine Minute und versuch es dann noch einmal.", "server": "Auf meiner Seite ist etwas schiefgelaufen. Bitte versuch es später noch einmal."}}</script>
 <footer>
 <span>© 2026 Anand Narasipuram</span>
 <span>Grafiken: Hairline von Lucas Marques (MIT)</span>
