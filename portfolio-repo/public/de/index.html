@@ -387,7 +387,8 @@ table.paired tbody th { font-family: var(--note); font-weight: 500; font-size: 0
 .tags li { border: 1px solid var(--rule); padding: 4px 11px; font-size: 0.875rem; }
 .links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-weight: 600; }
 @media (max-width: 760px) { .proj { grid-template-columns: 1fr; } }
-.group-h { margin-top: clamp(36px, 5vw, 56px); font-size: 0.8125rem; font-family: var(--note); font-weight: 500; color: var(--muted); padding-bottom: 10px; }
+.group-h { margin-top: clamp(48px, 6vw, 72px); font-size: 0.95rem; font-family: var(--note); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.group-i { margin: 8px 0 0; padding-bottom: 16px; max-width: 60ch; color: var(--muted); }
 
 .sub { font-size: 0.8125rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--muted, inherit); margin: clamp(28px,4vw,44px) 0 0; }
 /* toolkit */
@@ -974,7 +975,7 @@ body { padding-bottom: 84px; }
 <div class="cols" style="margin-top:0">
 <div class="c-7">
 <h2 id="h-ai">KI-Projekte</h2>
-<p class="lede">Funktionierende Prototypen aus dem Ironhack-Bootcamp AI Consulting and Integration (Juli bis September 2026) und aus der Vorbereitung auf Product-Manager-Interviews. Jeder startet bei einem echten Problem aus Energie, Heizung oder Kleinunternehmen.</p>
+<p class="lede">Funktionierende Prototypen, 2026 entstanden während eines angewandten KI-Bootcamps (Ironhack) und als Portfolio-Fälle für Produktrollen. Jeder startet bei einem echten Problem aus Energie, Heizung oder Kleinunternehmen.</p>
 </div>
 <figure class="fig-box c-5">
 <div aria-label="Isometrischer Commit-Graph auf einem Board. Mit dem Zeiger einen Commit samt Verlauf anheben." class="fig" id="fig-branches" role="img"></div>
@@ -983,16 +984,18 @@ body { padding-bottom: 84px; }
 </div>
 <nav class="subnav" aria-label="Auf dieser Seite">
   <a href="#ai-projects/heat-pump" data-t="heat-pump">Heat Pump Copilot</a>
-  <a href="#ai-projects/book-bot" data-t="book-bot">Schulbuch-Bot</a>
-  <a href="#ai-projects/launch-kit" data-t="launch-kit">Launch Kit</a>
-  <a href="#ai-projects/labs" data-t="labs">Agent-Labs</a>
   <a href="#ai-projects/delivery-copilot" data-t="delivery-copilot">Delivery Copilot</a>
   <a href="#ai-projects/portfolio-copilot" data-t="portfolio-copilot">Portfolio Copilot</a>
+  <a href="#ai-projects/launch-kit" data-t="launch-kit">Launch Kit</a>
+  <a href="#ai-projects/book-bot" data-t="book-bot">Schulbuch-Bot</a>
+  <a href="#ai-projects/labs" data-t="labs">Agent-Labs</a>
 </nav>
 
-<h3 class="group-h">IRONHACK-BOOTCAMP</h3>
+<h3 class="group-h">Energie und Heizung</h3>
+<p class="group-i">KI für Installateure vor Ort und für den Lieferantenwechsel in vier europäischen Märkten.</p>
+
 <article class="proj" id="heat-pump">
-<div class="meta">Abschlussprojekt<span>Einzelarbeit, September 2026</span></div>
+<div class="meta">Abschlussprojekt<span>Ironhack-Bootcamp, Sept. 2026</span></div>
 <div>
 <h3>Heat Pump Copilot</h3>
 <p>Ein Copilot für Inbetriebnahme und Konnektivität für Installateure bei kleinen und mittleren Wärmepumpen-Herstellern, die in den deutschen Markt eintreten. Er löst zwei Probleme im Feld: Fehlercodes, die Installateure vor Ort nicht lösen können, und Verbindungsabbrüche der Regler, die Kunden für einen Hardwaredefekt halten.</p>
@@ -1005,35 +1008,9 @@ body { padding-bottom: 84px; }
 </div>
 </div>
 </article>
-<article class="proj" id="book-bot">
-<div class="meta">Projekt 3<span>Einzelarbeit, August 2026</span></div>
-<div>
-<h3>School Book Order Bot</h3>
-<p>Ein n8n-Workflow, der Schulbuchbestellungen aus dem Telegram-Chat einer Familienbuchhandlung entgegennimmt. Er liest Text und fotografierte handschriftliche Bestellungen, gleicht sie mit dem Verlagskatalog ab, protokolliert jede Bestellung und beantwortet Statusfragen. Auf Wunsch fasst er offene Bestellungen zu einer Liste pro Verlag zusammen, versandfertig.</p>
-<p class="small">Katalogextraktion aus einer 44-seitigen Verlagspreislisten-PDF, ein tägliches Dashboard für die Ladeninhaberin bzw. den Ladeninhaber und eine Prüfung nach EU AI Act (minimales Risiko, mit Transparenzpflicht) und DSGVO für einen möglichen Einsatz bei anderen unabhängigen Buchhandlungen.</p>
-<ul class="tags"><li>n8n</li><li>Telegram</li><li>OpenAI vision</li><li>Google Sheets</li></ul>
-</div>
-</article>
-<article class="proj" id="launch-kit">
-<div class="meta">Projekt 2<span>Teamprojekt, 2 Tage</span></div>
-<div>
-<h3>Feature Launch Kit</h3>
-<p>Verwandelt die Dokumentation eines Features in Launch-Material: eine Marketing-E-Mail, eine Anleitung und ein Vertriebs-One-Pager. Das MVP übergibt das Dokument direkt im Prompt und nutzt zwei Sprachmodelle, OpenAI als primäres und Cohere als Fallback.</p>
-<p class="small">Mein Part: der LLM-Client samt Fallback-Logik und das Prompt-Template für den Vertriebs-One-Pager.</p>
-<ul class="tags"><li>Python</li><li>OpenAI</li><li>Cohere</li><li>Streamlit</li></ul>
-</div>
-</article>
-<article class="proj" id="labs">
-<div class="meta">Agent-Labs<span>Juli bis September 2026</span></div>
-<div>
-<h3>Agenten-, RAG- und Automatisierungs-Labs</h3>
-<p>Ein LangGraph-Reklamationsprozessor mit bedingtem Validierungsschritt, ein n8n-Logger von Telegram nach Airtable, eine Untersuchung zweier n8n-RAG-Workflows mit Pinecone, OpenAI-Embeddings und Cohere-Reranker sowie ein Vergleich von Chunking-Strategien für ein PDF und eine Podcast-Aufnahme.</p>
-<ul class="tags"><li>LangGraph</li><li>n8n</li><li>Pinecone</li><li>Airtable</li></ul>
-</div>
-</article>
-<h3 class="group-h">FÜR INTERVIEWS GEBAUT</h3>
+
 <article class="proj" id="delivery-copilot">
-<div class="meta">Product Manager, Energiemarkt<span>Interview-Showcase, 2026</span></div>
+<div class="meta">Portfolio-Fall<span>2026</span></div>
 <div>
 <h3>Delivery Lifecycle Diagnostics Copilot</h3>
 <p>Ein Dashboard zum Lieferantenwechsel-Trichter mit einem KI-Triage-Agenten, der erklärt, wo und warum Kundenwechsel ins Stocken geraten. Es bildet den Lebenszyklus in Deutschland, Norwegen, Schweden und den Niederlanden ab, samt den Regeln des jeweiligen Marktes: bilateraler Wechsel nach GPKE in Deutschland, das zentrale Elhub in Norwegen und EDSN in den Niederlanden.</p>
@@ -1042,12 +1019,48 @@ body { padding-bottom: 84px; }
 <div class="links"><a href="https://delivery-lifecycle-diagnostics-copilot.streamlit.app/" rel="noopener">Live demo</a></div>
 </div>
 </article>
+
+<h3 class="group-h">Tools für das Produktmanagement</h3>
+<p class="group-i">KI, die Produktarbeit unterstützt: Portfolioentscheidungen und Launch-Material.</p>
+
 <article class="proj" id="portfolio-copilot">
-<div class="meta">Produktportfolio-Management<span>Interview-Showcase, 2026</span></div>
+<div class="meta">Portfolio-Fall<span>2026</span></div>
 <div>
 <h3>Portfolio Copilot</h3>
 <p>Eine Streamlit-App für KI-gestütztes Produktportfolio-Management. Ein LLM-Intake markiert schwache Ideen mit einem Widerlegungssignal, Ideen werden nach gewichteten Kriterien bewertet und durchlaufen die Gates Explore, Validate, Scale und Stop, und jeder Business Case wird auf Sensitivität getestet. Aufgebaut um ein beispielhaftes Konzept zur Rechenzentrumskühlung.</p>
 <ul class="tags"><li>Streamlit</li><li>LLM-Intake</li><li>Stage Gates</li><li>Business-Case-Modell</li></ul>
+</div>
+</article>
+
+<article class="proj" id="launch-kit">
+<div class="meta">Teamprojekt<span>Ironhack, 2 Tage</span></div>
+<div>
+<h3>Feature Launch Kit</h3>
+<p>Verwandelt die Dokumentation eines Features in Launch-Material: eine Marketing-E-Mail, eine Anleitung und ein Vertriebs-One-Pager. Das MVP übergibt das Dokument direkt im Prompt und nutzt zwei Sprachmodelle, OpenAI als primäres und Cohere als Fallback.</p>
+<p class="small">Mein Part: der LLM-Client samt Fallback-Logik und das Prompt-Template für den Vertriebs-One-Pager.</p>
+<ul class="tags"><li>Python</li><li>OpenAI</li><li>Cohere</li><li>Streamlit</li></ul>
+</div>
+</article>
+
+<h3 class="group-h">Automatisierung und KI-Bausteine</h3>
+<p class="group-i">Automatisierung für kleine Betriebe und das technische Fundament hinter den größeren Projekten.</p>
+
+<article class="proj" id="book-bot">
+<div class="meta">Bootcamp-Projekt<span>Ironhack, Aug. 2026</span></div>
+<div>
+<h3>School Book Order Bot</h3>
+<p>Ein n8n-Workflow, der Schulbuchbestellungen aus dem Telegram-Chat einer Familienbuchhandlung entgegennimmt. Er liest Text und fotografierte handschriftliche Bestellungen, gleicht sie mit dem Verlagskatalog ab, protokolliert jede Bestellung und beantwortet Statusfragen. Auf Wunsch fasst er offene Bestellungen zu einer Liste pro Verlag zusammen, versandfertig.</p>
+<p class="small">Katalogextraktion aus einer 44-seitigen Verlagspreislisten-PDF, ein tägliches Dashboard für die Ladeninhaberin bzw. den Ladeninhaber und eine Prüfung nach EU AI Act (minimales Risiko, mit Transparenzpflicht) und DSGVO für einen möglichen Einsatz bei anderen unabhängigen Buchhandlungen.</p>
+<ul class="tags"><li>n8n</li><li>Telegram</li><li>OpenAI vision</li><li>Google Sheets</li></ul>
+</div>
+</article>
+
+<article class="proj" id="labs">
+<div class="meta">Agent-Labs<span>Ironhack, Juli bis Sept. 2026</span></div>
+<div>
+<h3>Agenten-, RAG- und Automatisierungs-Labs</h3>
+<p>Ein LangGraph-Reklamationsprozessor mit bedingtem Validierungsschritt, ein n8n-Logger von Telegram nach Airtable, eine Untersuchung zweier n8n-RAG-Workflows mit Pinecone, OpenAI-Embeddings und Cohere-Reranker sowie ein Vergleich von Chunking-Strategien für ein PDF und eine Podcast-Aufnahme.</p>
+<ul class="tags"><li>LangGraph</li><li>n8n</li><li>Pinecone</li><li>Airtable</li></ul>
 </div>
 </article>
 </section>

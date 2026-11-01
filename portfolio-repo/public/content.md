@@ -277,10 +277,10 @@
 ## ai-projects
 
 [ai-projects-01] AI projects
-[ai-projects-02] Working prototypes from the Ironhack AI Consulting and Integration bootcamp (July to September 2026), and from preparing for product manager interviews. Each one starts from a real problem in energy, heating or small business.
+[ai-projects-02] Working prototypes built in 2026 during an applied AI bootcamp (Ironhack) and as portfolio cases for product roles. Each one starts from a real problem in energy, heating or small business.
 [ai-projects-03] Move across the board to raise a commit.  (*)
-[ai-projects-04] IRONHACK BOOTCAMP
-[ai-projects-05] Capstone Individual, September 2026  (*)
+[ai-projects-04] ENERGY AND HEATING
+[ai-projects-05] Capstone Ironhack bootcamp, Sept 2026  (*)
 [ai-projects-06] Heat Pump Copilot
 [ai-projects-07] A commissioning and connectivity copilot for installers at small and mid-sized heat pump vendors entering the German market. It tackles two field problems: fault codes that installers cannot resolve on site, and controller connection drops that customers mistake for hardware failure.
 [ai-projects-08] Retrieval over manufacturer manuals, a rules-based commissioning completeness checker, an early-warning tool for drops in heat pump efficiency (COP), tracing with LangSmith and an LLM-as-judge evaluation inside the app. Round 1 covered market sizing and a Tableau dashboard. Round 2 covered EU AI Act classification, GDPR, ROI and risk, and deployment strategy.
@@ -290,7 +290,7 @@
 [ai-projects-12] OpenAI
 [ai-projects-13] LangSmith
 [ai-projects-14] Tableau
-[ai-projects-15] Project 3 Individual, August 2026  (*)
+[ai-projects-15] Bootcamp project Ironhack, Aug 2026  (*)
 [ai-projects-16] School Book Order Bot
 [ai-projects-17] An n8n workflow that takes school book orders from a family bookshop's Telegram chat. It reads text and photographed handwritten orders, matches them against the publisher catalogue, logs each order and answers status questions. On request it consolidates open orders into one list per publisher, ready to send.
 [ai-projects-18] Catalogue extraction from a 44-page publisher price list PDF, a daily dashboard for the shop owner, and an audit against the EU AI Act (minimal risk, with a transparency duty) and GDPR for a possible rollout to other independent booksellers.
@@ -298,7 +298,7 @@
 [ai-projects-20] Telegram
 [ai-projects-21] OpenAI vision
 [ai-projects-22] Google Sheets
-[ai-projects-23] Project 2 Team project, 2 days  (*)
+[ai-projects-23] Team project Ironhack, 2 days  (*)
 [ai-projects-24] Feature Launch Kit
 [ai-projects-25] Turns a feature's documentation into launch material: a marketing email, a user guide and a sales one-pager. The MVP injects the document directly into the prompt and runs two language models, OpenAI as primary and Cohere as fallback.
 [ai-projects-26] My part: the LLM client, including the fallback logic, and the sales one-pager prompt template.
@@ -306,15 +306,15 @@
 [ai-projects-28] OpenAI
 [ai-projects-29] Cohere
 [ai-projects-30] Streamlit
-[ai-projects-31] Agent labs July to September 2026  (*)
+[ai-projects-31] Agent labs Ironhack, Jul to Sep 2026  (*)
 [ai-projects-32] Agents, RAG and automation labs
 [ai-projects-33] A LangGraph complaint processor with a conditional validation step, an n8n Telegram-to-Airtable logger, a study of two n8n RAG workflows built on Pinecone, OpenAI embeddings and a Cohere reranker, and a comparison of chunking strategies for a PDF and a podcast recording.
 [ai-projects-34] LangGraph
 [ai-projects-35] n8n
 [ai-projects-36] Pinecone
 [ai-projects-37] Airtable
-[ai-projects-38] BUILT FOR INTERVIEWS
-[ai-projects-39] Product manager, energy market Interview showcase, 2026  (*)
+[ai-projects-38] PRODUCT MANAGEMENT TOOLS
+[ai-projects-39] Portfolio case 2026  (*)
 [ai-projects-40] Delivery Lifecycle Diagnostics Copilot
 [ai-projects-41] A supplier-switch funnel dashboard with an AI triage agent that explains where and why customer switches stall. It models the lifecycle across Germany, Norway, Sweden and the Netherlands, including each market's own rules: bilateral switching under GPKE in Germany, the central Elhub in Norway, and EDSN in the Netherlands.
 [ai-projects-42] An actor and process map, a boundary memo on foundational delivery versus contract logic, a natural-language query layer over the case data, and an integration roadmap for connecting to real systems. Case data is synthetic.
@@ -322,7 +322,7 @@
 [ai-projects-44] LLM agent
 [ai-projects-45] Synthetic data
 [ai-projects-46] Process mapping
-[ai-projects-47] Product portfolio management Interview showcase, 2026  (*)
+[ai-projects-47] Portfolio case 2026  (*)
 [ai-projects-48] Portfolio Copilot
 [ai-projects-49] A Streamlit app for AI-supported product portfolio management. An LLM intake step flags weak ideas with a disproof signal, ideas are scored on weighted criteria and move through Explore, Validate, Scale and Stop gates, and each business case is tested for sensitivity. Built around an illustrative data center cooling concept.
 [ai-projects-50] Streamlit

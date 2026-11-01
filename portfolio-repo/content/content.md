@@ -135,35 +135,38 @@ Awards:
 - 2018: hubitation finals winner; Smartivate won a place at EXPO REAL 2018, the real estate trade fair.
 
 ## [ai-projects] AI projects · Summary | ai-projects
-Working prototypes from the Ironhack AI Consulting and Integration bootcamp (July to September 2026), and from preparing for product manager interviews. Each one starts from a real problem in energy, heating or small business. Six projects: Heat Pump Copilot, School Book Order Bot, Feature Launch Kit, Agents/RAG/automation labs, Delivery Lifecycle Diagnostics Copilot, Portfolio Copilot.
+Working prototypes built in 2026 during an applied AI bootcamp (Ironhack AI Consulting and Integration, July to September 2026) and as portfolio cases for product roles. Each one starts from a real problem in energy, heating or small business. Six projects in three groups:
+- Energy and heating (AI for installers in the field and for supplier switching across four European markets): Heat Pump Copilot, Delivery Lifecycle Diagnostics Copilot.
+- Product management tools (AI that supports product work: portfolio decisions and launch material): Portfolio Copilot, Feature Launch Kit.
+- Automation and AI building blocks (small-business automation and the technical groundwork behind the bigger projects): School Book Order Bot, Agents/RAG/automation labs.
 
 ## [ai-projects-heat-pump] AI projects · Heat Pump Copilot | ai-projects/heat-pump
-Capstone, individual, September 2026. A commissioning and connectivity copilot for installers at small and mid-sized heat pump vendors entering the German market. It tackles two field problems: fault codes that installers cannot resolve on site, and controller connection drops that customers mistake for hardware failure.
+Capstone, Ironhack bootcamp, September 2026. A commissioning and connectivity copilot for installers at small and mid-sized heat pump vendors entering the German market. It tackles two field problems: fault codes that installers cannot resolve on site, and controller connection drops that customers mistake for hardware failure.
 Retrieval over manufacturer manuals, a rules-based commissioning completeness checker, an early-warning tool for drops in heat pump efficiency (COP), tracing with LangSmith and an LLM-as-judge evaluation inside the app. Round 1 covered market sizing and a Tableau dashboard. Round 2 covered EU AI Act classification, GDPR, ROI and risk, and deployment strategy.
 Tools: Streamlit, LangChain, Pinecone, OpenAI, LangSmith, Tableau. Live demo and GitHub repositories (round 1 and round 2) are linked on the site.
 
-## [ai-projects-book-bot] AI projects · Book Order Bot | ai-projects/book-bot
-School Book Order Bot (Project 3, individual, August 2026). An n8n workflow that takes school book orders from a family bookshop's Telegram chat. It reads text and photographed handwritten orders, matches them against the publisher catalogue, logs each order and answers status questions. On request it consolidates open orders into one list per publisher, ready to send.
-Catalogue extraction from a 44-page publisher price list PDF, a daily dashboard for the shop owner, and an audit against the EU AI Act (minimal risk, with a transparency duty) and GDPR for a possible rollout to other independent booksellers.
-Tools: n8n, Telegram, OpenAI vision, Google Sheets.
-
-## [ai-projects-launch-kit] AI projects · Launch Kit | ai-projects/launch-kit
-Feature Launch Kit (Project 2, team project, 2 days). Turns a feature's documentation into launch material: a marketing email, a user guide and a sales one-pager. The MVP injects the document directly into the prompt and runs two language models, OpenAI as primary and Cohere as fallback.
-Anand's part: the LLM client, including the fallback logic, and the sales one-pager prompt template.
-Tools: Python, OpenAI, Cohere, Streamlit.
-
-## [ai-projects-labs] AI projects · Agent labs | ai-projects/labs
-Agents, RAG and automation labs (July to September 2026): a LangGraph complaint processor with a conditional validation step, an n8n Telegram-to-Airtable logger, a study of two n8n RAG workflows built on Pinecone, OpenAI embeddings and a Cohere reranker, and a comparison of chunking strategies for a PDF and a podcast recording.
-Tools: LangGraph, n8n, Pinecone, Airtable.
-
 ## [ai-projects-delivery-copilot] AI projects · Delivery Copilot | ai-projects/delivery-copilot
-Delivery Lifecycle Diagnostics Copilot (interview showcase for a product manager role in the energy market, 2026). A supplier-switch funnel dashboard with an AI triage agent that explains where and why customer switches stall. It models the lifecycle across Germany, Norway, Sweden and the Netherlands, including each market's own rules: bilateral switching under GPKE in Germany, the central Elhub in Norway, and EDSN in the Netherlands.
+Delivery Lifecycle Diagnostics Copilot (portfolio case, 2026). A supplier-switch funnel dashboard with an AI triage agent that explains where and why customer switches stall. It models the lifecycle across Germany, Norway, Sweden and the Netherlands, including each market's own rules: bilateral switching under GPKE in Germany, the central Elhub in Norway, and EDSN in the Netherlands.
 An actor and process map, a boundary memo on foundational delivery versus contract logic, a natural-language query layer over the case data, and an integration roadmap for connecting to real systems. Case data is synthetic. A live demo is linked on the site.
 Tools: Streamlit, LLM agent, synthetic data, process mapping.
 
 ## [ai-projects-portfolio-copilot] AI projects · Portfolio Copilot | ai-projects/portfolio-copilot
-Portfolio Copilot (interview showcase for product portfolio management, 2026). A Streamlit app for AI-supported product portfolio management. An LLM intake step flags weak ideas with a disproof signal, ideas are scored on weighted criteria and move through Explore, Validate, Scale and Stop gates, and each business case is tested for sensitivity. Built around an illustrative data center cooling concept.
+Portfolio Copilot (portfolio case, 2026). A Streamlit app for AI-supported product portfolio management. An LLM intake step flags weak ideas with a disproof signal, ideas are scored on weighted criteria and move through Explore, Validate, Scale and Stop gates, and each business case is tested for sensitivity. Built around an illustrative data center cooling concept.
 Tools: Streamlit, LLM intake, stage gates, business case model.
+
+## [ai-projects-launch-kit] AI projects · Launch Kit | ai-projects/launch-kit
+Feature Launch Kit (team project, Ironhack, 2 days). Turns a feature's documentation into launch material: a marketing email, a user guide and a sales one-pager. The MVP injects the document directly into the prompt and runs two language models, OpenAI as primary and Cohere as fallback.
+Anand's part: the LLM client, including the fallback logic, and the sales one-pager prompt template.
+Tools: Python, OpenAI, Cohere, Streamlit.
+
+## [ai-projects-book-bot] AI projects · Book Order Bot | ai-projects/book-bot
+School Book Order Bot (bootcamp project, Ironhack, August 2026). An n8n workflow that takes school book orders from a family bookshop's Telegram chat. It reads text and photographed handwritten orders, matches them against the publisher catalogue, logs each order and answers status questions. On request it consolidates open orders into one list per publisher, ready to send.
+Catalogue extraction from a 44-page publisher price list PDF, a daily dashboard for the shop owner, and an audit against the EU AI Act (minimal risk, with a transparency duty) and GDPR for a possible rollout to other independent booksellers.
+Tools: n8n, Telegram, OpenAI vision, Google Sheets.
+
+## [ai-projects-labs] AI projects · Agent labs | ai-projects/labs
+Agents, RAG and automation labs (Ironhack, July to September 2026): a LangGraph complaint processor with a conditional validation step, an n8n Telegram-to-Airtable logger, a study of two n8n RAG workflows built on Pinecone, OpenAI embeddings and a Cohere reranker, and a comparison of chunking strategies for a PDF and a podcast recording.
+Tools: LangGraph, n8n, Pinecone, Airtable.
 
 ## [contact] Contact | contact
 "Ready to bring smart energy products to the next level." Anand is open to senior product roles in IoT, smart buildings, energy and applied AI. Visitors can book an intro call to get to know him, message him on LinkedIn (linkedin.com/in/anandnarasipuram) or email anand.narasipuram@gmail.com. His CV (2 pages, PDF) can be downloaded in English and German.
