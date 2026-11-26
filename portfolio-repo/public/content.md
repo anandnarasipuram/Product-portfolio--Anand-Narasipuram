@@ -110,6 +110,7 @@
 [smartivate-22] Pre-launch testing. The configurator went through monthly software testing events at CyberForum Karlsruhe, with 5 to 7 testers each month for 7 to 9 months before launch.  (*)
 [smartivate-23] Growth. End-to-end SEO, including configurator links in smart home forums and backlink building. Google Analytics and heatmaps tracked drop-offs, button clicks and regional access across Germany.  (*)
 [smartivate-24] Recognition. hubitation finals winner 2018, 3rd place at the SmartHome Deutschland Award 2019 and Proptech Top 100 2020. See the Credentials tab.  (*)
+[smartivate-25] Next chapter: the energy configurator. A new energy package configurator, built in November 2026, in German and English. It sizes a package from PV, storage, wallbox and heat-pump load, and applies the Smartivate idea to energy as the follow-up to the 450+ device integrations. Live at energy.smartivate.co.  (*)
 
 ## uponor
 
