@@ -49,7 +49,7 @@ A B2B2C business model with three parties:
 - Pre-launch testing: monthly software testing events at CyberForum Karlsruhe, with 5 to 7 testers each month for 7 to 9 months before launch.
 - Growth: end-to-end SEO, including configurator links in smart home forums and backlink building. Google Analytics and heatmaps tracked drop-offs, button clicks and regional access across Germany.
 - Recognition: hubitation finals winner 2018, 3rd place at the SmartHome Deutschland Award 2019, Proptech Top 100 2020.
-- Energy configurator (next chapter, built November 2026): a new energy package configurator in German and English that sizes a package from PV, storage, wallbox and heat-pump load. It applies the Smartivate idea to energy as the follow-up to the 450+ device integrations. Live at energy.smartivate.co.
+- Energy configurator (next chapter): a new energy package configurator in German and English that sizes a package from PV, storage, wallbox and heat-pump load. It applies the Smartivate idea to energy as the follow-up to the 450+ device integrations. Live at energy.smartivate.co.
 
 ## [uponor] EcoMate · Summary | uponor
 EcoMate (Uponor). Stage: 1 → N. Product Manager, IoT and Digital Services, July 2021 to July 2023, Frankfurt. He worked on connected building products for three European markets, from sensor pilots in real buildings to a business model that costs the customer nothing up front.
