@@ -570,6 +570,24 @@ body { padding-bottom: 84px; }
 .seek dt { font-family: var(--note); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .seek dd { margin: 6px 0 0; font-weight: 600; }
 @media (max-width: 799px) { .seek dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.photo { margin:0; align-self:start; }
+.photo img { display:block; width:100%; height:auto; border-radius:10px; box-shadow:0 18px 40px -22px rgba(40,20,90,.45); }
+.photo figcaption { font-family:var(--note); font-size:.75rem; color:var(--muted); margin-top:10px; }
+.hook { font-size:clamp(1.15rem,2.2vw,1.5rem); line-height:1.35; font-weight:500; color:var(--accent); max-width:34ch; margin:18px 0 0; }
+.strip { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:44px 0 8px; }
+.strip figure { margin:0; } .strip img { width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:10px; display:block; }
+.strip figcaption { font-family:var(--note); font-size:.72rem; color:var(--muted); margin-top:8px; }
+.trip { display:grid; grid-template-columns:1fr 1.25fr .9fr; gap:14px; align-items:end; margin:14px 0 8px; }
+.trip figure { margin:0; } .trip img { width:100%; border-radius:10px; display:block; border:1px solid var(--rule); background:#fff; }
+.trip figcaption { font-family:var(--note); font-size:.72rem; color:var(--muted); margin-top:8px; }
+.trip-h { font-family:var(--note); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:44px 0 0; }
+.shot { border:1px solid var(--rule); border-radius:10px; overflow:hidden; margin:26px 0 8px; background:#fff; }
+.shot .bar { height:28px; background:#ece9f6; display:flex; align-items:center; gap:6px; padding:0 12px; font-family:var(--note); font-size:.7rem; color:var(--muted); }
+.shot .bar i { width:9px; height:9px; border-radius:50%; background:#c9c3e0; }
+.shot img { display:block; width:100%; height:auto; }
+.cap-line { font-family:var(--note); font-size:.75rem; color:var(--muted); margin:0 0 8px; }
+@media (max-width:820px){ .strip,.trip{grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -669,7 +687,7 @@ body { padding-bottom: 84px; }
         <div class="jtext"><span class="cno">03 · Intelligent Heating Control (E.ON One) · 2023 to 2026</span>
           <h3>A building that heats itself smarter.</h3>
           <p>Intelligent Heating Control is an IoT heating SaaS. It cuts the energy a building uses without asking tenants to change anything. If the box ever loses its connection, it falls back to bypass mode and the heating keeps running.</p>
-          <dl class="jstat"><div><dt class="rust"><b class="cnt" data-to="18" data-pre="Up to " data-suf="%">Up to 18%</b></dt><dd>less heating energy</dd></div><div><dt><b class="cnt" data-to="400" data-suf="+">400+</b></dt><dd>field installations</dd></div><div><dt>7–10 yr</dt><dd>recurring SaaS model</dd></div></dl>
+          <dl class="jstat"><div><dt class="rust"><b class="cnt" data-to="18" data-pre="Up to " data-suf="%">Up to 18%</b></dt><dd>less heating energy</dd></div><div><dt><b class="cnt" data-to="1000" data-suf="+">1,000+</b></dt><dd>field installations</dd></div><div><dt>7–10 yr</dt><dd>recurring SaaS model</dd></div></dl>
           <p class="impact"><b>Impact</b>Less fuel burned in every connected building, every heating season.</p>
           <a class="more" href="#eon">Read the IHC case</a></div>
       </li>
@@ -712,6 +730,7 @@ body { padding-bottom: 84px; }
 <section class="panel" id="smartivate" tabindex="-1" aria-labelledby="h-smart">
   <span class="stage">0 → 1</span>
   <h2 id="h-smart">SmartHome Configurator <span class="co">(Smartivate)</span></h2>
+  <p class="hook">Hundreds of smart devices. One house that has to make them work together.</p>
   <p class="lede">Co-founder and Product Lead, 2018 to present. I built Germany's first IoT SaaS configurator, designed to remove smart home fragmentation and speed up energy efficiency.</p>
   <p class="short"><b>In short</b>Co-founder and Product Lead of Germany's first cross-brand IoT SaaS configurator: 450+ plug-and-play devices mapped for compatibility, 2,500+ users, EXIST-funded.</p>
   <nav class="subnav" aria-label="On this page">
@@ -721,6 +740,9 @@ body { padding-bottom: 84px; }
     <a href="#smartivate/energy" data-t="energy">Energy configurator</a>
   </nav>
   <div class="links"><a href="https://smartivate.co/classic/" target="_blank" rel="noopener">Try the configurator</a><a href="https://energy.smartivate.co/" target="_blank" rel="noopener">Try the energy configurator</a><a href="https://smartivate.de/" target="_blank" rel="noopener">Visit smartivate.de</a></div>
+
+  <div class="shot"><div class="bar"><i></i><i></i><i></i>&nbsp; energy.smartivate.co</div><img src="img/energy-configurator.webp" alt="EnergyPack: customize your system with live price and installation time" loading="lazy"></div>
+  <p class="cap-line">Built by me: PV, storage, wallbox and heat-pump load go in, a sized package with live price and install time comes out.</p>
 
   <div class="scroll">
     <table>
@@ -796,6 +818,7 @@ body { padding-bottom: 84px; }
 <section class="panel" id="uponor" tabindex="-1" aria-labelledby="h-upo">
   <span class="stage">1 → N</span>
   <h2 id="h-upo">EcoMate <span class="co">(Uponor)</span></h2>
+  <p class="hook">Heat loss is invisible, until you put a sensor on the pipe.</p>
   <p class="lede">Product Manager, IoT and Digital Services, July 2021 to July 2023, Frankfurt. I worked on connected building products for three European markets, from sensor pilots in real buildings to a business model that costs the customer nothing up front.</p>
   <p class="short"><b>In short</b>Product management for sensor-based heating optimisation across Germany, Spain and Denmark: pilots in multi-family, mixed and commercial buildings and a savings-share model with no customer CAPEX.</p>
   <nav class="subnav" aria-label="On this page">
@@ -814,10 +837,14 @@ body { padding-bottom: 84px; }
         <div><dt>3</dt><dd>European markets served</dd></div>
       </dl>
     </div>
-    <figure class="fig-box c-5">
-      <div class="fig" id="fig-phosphor" role="img" aria-label="Isometric floor plate covered in a grid of sensor points, some warm and some cold. Move the pointer across it to read the sensors."></div>
-      <figcaption id="cap-phosphor" aria-hidden="true"><span>Looking for the loss inside the building.</span> <span class="read"></span></figcaption>
-    </figure>
+    <figure class="photo c-5"><img src="img/upo-technical-room.webp" alt="Technical room with heating pipes and a sensor" loading="lazy"><figcaption>A pilot technical room. I ran pilots like this across three building types.</figcaption></figure>
+  </div>
+
+  <p class="trip-h">From sketch to screen</p>
+  <div class="trip">
+    <figure><img src="img/upo-sketch.webp" alt="Hand sketch of the dashboard" loading="lazy"><figcaption>1 · Hand sketch of the dashboard idea</figcaption></figure>
+    <figure><img src="img/upo-wireframe.webp" alt="Wireframe of the dashboard" loading="lazy"><figcaption>2 · Wireframe: what the customer needs to see first</figcaption></figure>
+    <figure><img src="img/upo-ui.webp" alt="Dashboard design with building and savings tiles" loading="lazy"><figcaption>3 · The design the Spain team built</figcaption></figure>
   </div>
 
   <div class="sec"><div class="cols top" style="margin-top:0">
@@ -859,6 +886,7 @@ body { padding-bottom: 84px; }
 <section class="panel" id="eon" tabindex="-1" aria-labelledby="h-eon">
   <span class="stage">1 → N</span>
   <h2 id="h-eon">Intelligent Heating Control, IHC <span class="co">(E.ON One)</span></h2>
+  <p class="hook">30 minutes in a basement, and an old boiler starts to think.</p>
   <p class="lede">Product Manager, Intelligent Heating Control (IHC), August 2023 to March 2026, Essen. I took start-up speed into corporate scale, aimed at the €3B building energy problem.</p>
   <p class="short"><b>In short</b>Product Manager for IHC at E.ON One: four business models, a Danfoss partnership, a 200+ installer network and a fail-safe rollout.</p>
   <nav class="subnav" aria-label="On this page">
@@ -873,16 +901,17 @@ body { padding-bottom: 84px; }
       <p style="margin-bottom:18px">An IoT-based smart heating SaaS, built with partners including Danfoss Leanheat, Roamler and Lemonbeat.</p>
       <dl class="stats">
         <div><dt class="rust">Up to 18%</dt><dd>reduction in heating energy consumption in the best installations</dd></div>
-        <div><dt>400+</dt><dd>IHC-Box field installations deployed</dd></div>
+        <div><dt>1,000+</dt><dd>IHC-Box field installations deployed</dd></div>
         <div><dt>7–10 yr</dt><dd>recurring SaaS revenue model built with Danfoss Leanheat</dd></div>
       </dl>
     </div>
-    <figure class="fig-box c-5">
-      <div class="fig" id="fig-plug" role="img" aria-label="Isometric wall socket with a plug on its cord. Move the pointer to draw the plug toward the socket."></div>
-      <figcaption id="cap-plug" aria-hidden="true"><span>Energy, one connection at a time.</span> <span class="read"></span></figcaption>
-    </figure>
+    <figure class="photo c-5"><img src="img/ihc-field-box.webp" alt="An IHC box installed in a basement" loading="lazy"><figcaption>A real installation: one box, 30–40 minutes, fitted by trained partners.</figcaption></figure>
   </div>
 
+  <div class="strip">
+    <figure><img src="img/ihc-field-cabinet.webp" alt="IHC box mounted above a heating control cabinet" loading="lazy"><figcaption>Field acceptance photo: the box above a heating control cabinet, part of the installation workflow I designed.</figcaption></figure>
+    <figure><img src="img/ihc-field-sensor.webp" alt="Temperature sensor clamped to a heating pipe" loading="lazy"><figcaption>The sensor on the flow pipe. Small hardware, set up right, is what makes the savings real.</figcaption></figure>
+  </div>
   <div class="sec" id="danfoss">
     <h3 class="sub-h">The Danfoss Leanheat partnership</h3>
     <ul class="points">

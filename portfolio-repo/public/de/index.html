@@ -566,6 +566,24 @@ body { padding-bottom: 84px; }
 .seek dt { font-family: var(--note); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .seek dd { margin: 6px 0 0; font-weight: 600; }
 @media (max-width: 799px) { .seek dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.photo { margin:0; align-self:start; }
+.photo img { display:block; width:100%; height:auto; border-radius:10px; box-shadow:0 18px 40px -22px rgba(40,20,90,.45); }
+.photo figcaption { font-family:var(--note); font-size:.75rem; color:var(--muted); margin-top:10px; }
+.hook { font-size:clamp(1.15rem,2.2vw,1.5rem); line-height:1.35; font-weight:500; color:var(--accent); max-width:34ch; margin:18px 0 0; }
+.strip { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:44px 0 8px; }
+.strip figure { margin:0; } .strip img { width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:10px; display:block; }
+.strip figcaption { font-family:var(--note); font-size:.72rem; color:var(--muted); margin-top:8px; }
+.trip { display:grid; grid-template-columns:1fr 1.25fr .9fr; gap:14px; align-items:end; margin:14px 0 8px; }
+.trip figure { margin:0; } .trip img { width:100%; border-radius:10px; display:block; border:1px solid var(--rule); background:#fff; }
+.trip figcaption { font-family:var(--note); font-size:.72rem; color:var(--muted); margin-top:8px; }
+.trip-h { font-family:var(--note); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:44px 0 0; }
+.shot { border:1px solid var(--rule); border-radius:10px; overflow:hidden; margin:26px 0 8px; background:#fff; }
+.shot .bar { height:28px; background:#ece9f6; display:flex; align-items:center; gap:6px; padding:0 12px; font-family:var(--note); font-size:.7rem; color:var(--muted); }
+.shot .bar i { width:9px; height:9px; border-radius:50%; background:#c9c3e0; }
+.shot img { display:block; width:100%; height:auto; }
+.cap-line { font-family:var(--note); font-size:.75rem; color:var(--muted); margin:0 0 8px; }
+@media (max-width:820px){ .strip,.trip{grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -659,7 +677,7 @@ body { padding-bottom: 84px; }
 <div class="jtext"><span class="cno">03 · Intelligent Heating Control (E.ON One) · 2023 bis 2026</span>
 <h3>Ein Gebäude, das intelligenter heizt.</h3>
 <p>Intelligent Heating Control ist eine IoT-Heizungs-SaaS. Sie senkt den Energieverbrauch eines Gebäudes, ohne dass Mieter etwas umstellen müssen. Verliert die Box ihre Verbindung, schaltet sie in den Bypass-Modus und die Heizung läuft weiter.</p>
-<dl class="jstat"><div><dt class="rust"><b class="cnt" data-pre="Bis zu " data-suf=" %" data-to="18">Bis zu 18 %</b></dt><dd>weniger Heizenergie</dd></div><div><dt><b class="cnt" data-suf="+" data-to="400">400+</b></dt><dd>Installationen im Feld</dd></div><div><dt>7–10 Jahre</dt><dd>wiederkehrendes SaaS-Modell</dd></div></dl>
+<dl class="jstat"><div><dt class="rust"><b class="cnt" data-pre="Bis zu " data-suf=" %" data-to="18">Bis zu 18 %</b></dt><dd>weniger Heizenergie</dd></div><div><dt><b class="cnt" data-suf="+" data-to="1000">1.000+</b></dt><dd>Installationen im Feld</dd></div><div><dt>7–10 Jahre</dt><dd>wiederkehrendes SaaS-Modell</dd></div></dl>
 <p class="impact"><b>Wirkung</b>Weniger verbrannter Brennstoff in jedem vernetzten Gebäude, in jeder Heizsaison.</p>
 <a class="more" href="#eon">Zum IHC-Case</a></div>
 </li>
@@ -701,6 +719,7 @@ body { padding-bottom: 84px; }
 <section aria-labelledby="h-smart" class="panel" id="smartivate" tabindex="-1">
 <span class="stage">0 → 1</span>
 <h2 id="h-smart">SmartHome-Konfigurator <span class="co">(Smartivate)</span></h2>
+  <p class="hook">Hunderte Smart-Home-Geräte. Ein Haus, in dem sie zusammenarbeiten müssen.</p>
 <p class="lede">Mitgründer und Product Lead, 2018 bis heute. Ich habe Deutschlands ersten IoT-SaaS-Konfigurator aufgebaut, um die Fragmentierung im Smart Home abzubauen und Energieeffizienz schneller voranzubringen.</p>
 <p class="short"><b>Kurz gesagt</b>Mitgründer und Product Lead des ersten markenübergreifenden IoT-SaaS-Konfigurators in Deutschland: 450+ Plug-and-play-Geräte auf Kompatibilität geprüft, 2.500+ Nutzer, EXIST-gefördert.</p>
 <nav class="subnav" aria-label="Auf dieser Seite">
@@ -710,7 +729,10 @@ body { padding-bottom: 84px; }
   <a href="#smartivate/energy" data-t="energy">Energie-Konfigurator</a>
 </nav>
 <div class="links"><a href="https://smartivate.co/classic/" target="_blank" rel="noopener">Konfigurator ausprobieren</a><a href="https://energy.smartivate.co/" target="_blank" rel="noopener">Energie-Konfigurator ausprobieren</a><a href="https://smartivate.de/" target="_blank" rel="noopener">Zu smartivate.de</a></div>
-<div class="scroll">
+<div class="shot"><div class="bar"><i></i><i></i><i></i>&nbsp; energy.smartivate.co</div><img src="../img/energy-configurator.webp" alt="EnergyPack: System anpassen mit Live-Preis und Installationszeit (englische Oberfläche)" loading="lazy"></div>
+  <p class="cap-line">Von mir gebaut: PV, Speicher, Wallbox und Wärmepumpenlast gehen rein, ein dimensioniertes Paket mit Live-Preis und Installationszeit kommt heraus.</p>
+
+  <div class="scroll">
 <table>
 <thead><tr><th scope="col">Status quo</th><th scope="col">Mit Smartivate</th></tr></thead>
 <tbody>
@@ -779,6 +801,7 @@ body { padding-bottom: 84px; }
 <section aria-labelledby="h-upo" class="panel" id="uponor" tabindex="-1">
 <span class="stage">1 → N</span>
 <h2 id="h-upo">EcoMate <span class="co">(Uponor)</span></h2>
+  <p class="hook">Wärmeverluste sieht man nicht, bis man einen Sensor ans Rohr setzt.</p>
 <p class="lede">Product Manager, IoT und Digital Services, Juli 2021 bis Juli 2023, Frankfurt. Ich habe an vernetzten Gebäudeprodukten für drei europäische Märkte gearbeitet, von Sensor-Piloten in realen Gebäuden bis zu einem Geschäftsmodell, das den Kunden vorab nichts kostet.</p>
 <p class="short"><b>Kurz gesagt</b>Produktmanagement für sensorbasierte Heizungsoptimierung in Deutschland, Spanien und Dänemark: Pilotprojekte in Mehrfamilien-, Misch- und Gewerbegebäuden und ein Savings-Share-Modell ohne Kunden-CAPEX.</p>
 <nav class="subnav" aria-label="Auf dieser Seite">
@@ -797,11 +820,15 @@ body { padding-bottom: 84px; }
 <div><dt>3</dt><dd>europäische Märkte betreut</dd></div>
 </dl>
 </div>
-<figure class="fig-box c-5">
-<div aria-label="Isometrische Geschossplatte mit einem Raster aus Sensorpunkten, einige warm, einige kalt. Mit dem Zeiger darüberfahren, um die Sensoren auszulesen." class="fig" id="fig-phosphor" role="img"></div>
-<figcaption aria-hidden="true" id="cap-phosphor"><span>Den Verlust im Gebäude aufspüren.</span> <span class="read"></span></figcaption>
-</figure>
+<figure class="photo c-5"><img src="../img/upo-technical-room.webp" alt="Technikraum mit Heizungsrohren und einem Sensor" loading="lazy"><figcaption>Ein Technikraum im Pilotprojekt. Solche Piloten habe ich in drei Gebäudetypen geleitet.</figcaption></figure>
 </div>
+
+  <p class="trip-h">Von der Skizze zum Bildschirm</p>
+  <div class="trip">
+    <figure><img src="../img/upo-sketch.webp" alt="Handskizze des Dashboards" loading="lazy"><figcaption>1 · Handskizze der Dashboard-Idee</figcaption></figure>
+    <figure><img src="../img/upo-wireframe.webp" alt="Wireframe des Dashboards" loading="lazy"><figcaption>2 · Wireframe: was der Kunde zuerst sehen muss</figcaption></figure>
+    <figure><img src="../img/upo-ui.webp" alt="Dashboard-Design mit Gebäude- und Einspar-Kacheln" loading="lazy"><figcaption>3 · Das Design, das das Spanien-Team umgesetzt hat</figcaption></figure>
+  </div>
 <div class="sec"><div class="cols top" style="margin-top:0">
 <div class="c-7" id="loop">
 <h3 class="sub-h">So funktioniert der geschlossene Regelkreis</h3>
@@ -839,6 +866,7 @@ body { padding-bottom: 84px; }
 <section aria-labelledby="h-eon" class="panel" id="eon" tabindex="-1">
 <span class="stage">1 → N</span>
 <h2 id="h-eon">Intelligent Heating Control, IHC <span class="co">(E.ON One)</span></h2>
+  <p class="hook">30 Minuten im Keller, und ein alter Heizkessel fängt an mitzudenken.</p>
 <p class="lede">Product Manager, Intelligent Heating Control (IHC), August 2023 bis März 2026, Essen. Ich habe Start-up-Tempo in den Konzern getragen, ausgerichtet auf das 3-Mrd.-€-Problem der Gebäudeenergie.</p>
 <p class="short"><b>Kurz gesagt</b>Product Manager für IHC bei E.ON One: vier Geschäftsmodelle, eine Danfoss-Partnerschaft, ein Netzwerk von 200+ Installateuren und ein ausfallsicherer Rollout.</p>
 <nav class="subnav" aria-label="Auf dieser Seite">
@@ -853,16 +881,17 @@ body { padding-bottom: 84px; }
 <p style="margin-bottom:18px">Eine IoT-basierte, smarte Heizungs-SaaS, entwickelt mit Partnern wie Danfoss Leanheat, Roamler und Lemonbeat.</p>
 <dl class="stats">
 <div><dt class="rust">Bis zu 18 %</dt><dd>weniger Heizenergieverbrauch in den besten Installationen</dd></div>
-<div><dt>400+</dt><dd>IHC-Boxen im Feld installiert</dd></div>
+<div><dt>1.000+</dt><dd>IHC-Boxen im Feld installiert</dd></div>
 <div><dt>7–10 Jahre</dt><dd>wiederkehrendes SaaS-Erlösmodell, gemeinsam mit Danfoss Leanheat aufgebaut</dd></div>
 </dl>
 </div>
-<figure class="fig-box c-5">
-<div aria-label="Isometrische Steckdose mit Stecker am Kabel. Mit dem Zeiger den Stecker zur Steckdose ziehen." class="fig" id="fig-plug" role="img"></div>
-<figcaption aria-hidden="true" id="cap-plug"><span>Energie, Verbindung für Verbindung.</span> <span class="read"></span></figcaption>
-</figure>
+<figure class="photo c-5"><img src="../img/ihc-field-box.webp" alt="Eine IHC-Box, installiert in einem Keller" loading="lazy"><figcaption>Eine echte Installation: eine Box, 30–40 Minuten, eingebaut von geschulten Partnern.</figcaption></figure>
 </div>
-<div class="sec" id="danfoss">
+<div class="strip">
+    <figure><img src="../img/ihc-field-cabinet.webp" alt="IHC-Box über einem Heizungsschaltschrank" loading="lazy"><figcaption>Abnahmefoto aus dem Feld: die Box über einem Heizungsschaltschrank, Teil des Installations-Workflows, den ich entworfen habe.</figcaption></figure>
+    <figure><img src="../img/ihc-field-sensor.webp" alt="Temperaturfühler an einem Heizungsrohr" loading="lazy"><figcaption>Der Fühler am Vorlauf. Kleine Hardware, richtig eingerichtet, macht die Einsparung real.</figcaption></figure>
+  </div>
+  <div class="sec" id="danfoss">
 <h3 class="sub-h">Die Partnerschaft mit Danfoss Leanheat</h3>
 <ul class="points">
 <li><b>Aufgabenteilung.</b> E.ON One lieferte die IHC-Boxen. Der KI-Algorithmus von Danfoss Leanheat optimierte die Heizenergie für Fernwärme, Gas- und Ölkessel in Deutschland.</li>
