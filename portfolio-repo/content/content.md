@@ -136,8 +136,8 @@ Awards:
 - 2018: hubitation finals winner; Smartivate won a place at EXPO REAL 2018, the real estate trade fair.
 
 ## [ai-projects] AI projects · Summary | ai-projects
-Working prototypes built in 2026 during an applied AI bootcamp (Ironhack AI Consulting and Integration, July to September 2026) and as portfolio cases for product roles. Each one starts from a real problem in energy, heating or small business. Six projects in three groups:
-- Energy and heating (AI for installers in the field and for supplier switching across four European markets): Heat Pump Copilot, Delivery Lifecycle Diagnostics Copilot.
+Working prototypes built in 2026 during an applied AI bootcamp (Ironhack AI Consulting and Integration, July to September 2026) and as portfolio cases for product roles. Each one starts from a real problem in energy, heating or small business. Seven projects in three groups:
+- Energy and heating (AI for installers in the field, for grid operators and for supplier switching across four European markets): Heat Pump Copilot, DSO Market Navigator, Delivery Lifecycle Diagnostics Copilot.
 - Product management tools (AI that supports product work: portfolio decisions and launch material): Portfolio Copilot, Feature Launch Kit.
 - Automation and AI building blocks (small-business automation and the technical groundwork behind the bigger projects): School Book Order Bot, Agents/RAG/automation labs.
 
@@ -145,6 +145,11 @@ Working prototypes built in 2026 during an applied AI bootcamp (Ironhack AI Cons
 Capstone, Ironhack bootcamp, September 2026. A commissioning and connectivity copilot for installers at small and mid-sized heat pump vendors entering the German market. It tackles two field problems: fault codes that installers cannot resolve on site, and controller connection drops that customers mistake for hardware failure.
 Retrieval over manufacturer manuals, a rules-based commissioning completeness checker, an early-warning tool for drops in heat pump efficiency (COP), tracing with LangSmith and an LLM-as-judge evaluation inside the app. Round 1 covered market sizing and a Tableau dashboard. Round 2 covered EU AI Act classification, GDPR, ROI and risk, and deployment strategy.
 Tools: Streamlit, LangChain, Pinecone, OpenAI, LangSmith, Tableau. Live demo and GitHub repositories (round 1 and round 2) are linked on the site.
+
+## [ai-projects-dso-navigator] AI projects · DSO Market Navigator | ai-projects/dso-navigator
+DSO Market Navigator (portfolio case, December 2026). A market prioritisation tool for a product team selling low-voltage grid monitoring to distribution system operators (DSOs). It answers which operators to win next and with which offer. Each operator is scored on grid pressure (heat pump and wallbox growth, PV density, digitalisation gap) and on access (size, independence from groups with their own solution), and sliders re-weight the criteria and update the map and ranking instantly.
+A traffic-light quadrant map, a ranking of 16 illustrative operator profiles with a suggested entry offer (a fixed-price pilot at about 10 substations, then a hotspot rollout), a business case calculator with price tiers, and an AI-written briefing for the first conversation. Market context comes from public sources: 871 DSOs in Germany and roughly 570,000 local substations. Operator profiles and prices are fictional; a CSV import swaps in real data. Available in German and English. A live demo and the GitHub repository are linked on the site.
+Tools: Streamlit, Claude, scoring model, business case.
 
 ## [ai-projects-delivery-copilot] AI projects · Delivery Copilot | ai-projects/delivery-copilot
 Delivery Lifecycle Diagnostics Copilot (portfolio case, 2026). A supplier-switch funnel dashboard with an AI triage agent that explains where and why customer switches stall. It models the lifecycle across Germany, Norway, Sweden and the Netherlands, including each market's own rules: bilateral switching under GPKE in Germany, the central Elhub in Norway, and EDSN in the Netherlands.
