@@ -4,6 +4,7 @@ from playwright.sync_api import sync_playwright
 APP_URLS = [
     "https://heat-pump-copilot.streamlit.app",
     "https://delivery-lifecycle-diagnostics-copilot.streamlit.app",
+    "https://dso-market-navigator.streamlit.app",
 ]
 
 WAKE_BUTTON = "button:has-text('get this app back up')"
